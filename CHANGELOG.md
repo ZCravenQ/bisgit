@@ -15,6 +15,13 @@
 - glossary command with advanced git terms
 - completions
 
+## [0.14.0] - 2026-12-26
+
+### Changed
+
+- bisgit coauthor supports a -m --message flag
+- bisgit coauthor command improved ux
+
 ## [0.13.0] - 2026-09-04
 
 ### Added
